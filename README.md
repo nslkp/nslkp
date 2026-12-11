@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://images.weserv.nl/?url=github.com/nslkp.png&w=140&h=140&fit=cover&mask=circle" width="110" height="110" alt="nslkp avatar" />
+<img src="https://avatars.githubusercontent.com/u/209388920?v=4" width="110" height="110" alt="nslkp avatar" />
 
 # `nslkp`
 **Systems, Networks, DevOps & Full-Stack Dev**
